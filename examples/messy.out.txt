@@ -1,0 +1,6 @@
+5 row(s): 3 error(s), 2 warning(s)
+  BK-100: error: eta-before-etd: row 1: ETA 2026-12-10 is before ETD 2026-12-20
+  BK-101: error: ata-before-etd: row 2: ATA 2026-11-08 is before ETD 2026-11-10
+  BK-102: warning: late-arrival: row 3: ATA 2026-11-18 is after ETA 2026-11-10
+  BK-103: warning: eta-passed: row 4: ETA 2026-11-15 is before 2026-12-01 and ATA is empty
+  BK-104: error: bad-date: row 5: ETD not YYYY-MM-DD: '2026-13-40'
