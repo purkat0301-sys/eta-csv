@@ -1,0 +1,18 @@
+{
+  "shots": [
+    {
+      "output": "docs/messy.svg",
+      "command": ["eta-csv", "examples/sail.csv", "--today", "2026-12-01"],
+      "expect_exit": 1,
+      "cols": 110,
+      "title": "eta-csv examples/sail.csv --today 2026-12-01"
+    },
+    {
+      "output": "docs/clean.svg",
+      "command": ["eta-csv", "examples/sail-clean.csv", "--today", "2026-12-01"],
+      "expect_exit": 0,
+      "cols": 80,
+      "title": "eta-csv examples/sail-clean.csv --today 2026-12-01"
+    }
+  ]
+}
